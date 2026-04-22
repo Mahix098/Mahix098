@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I’m Mahi 👋<br>I’m a BCA student and an aspiring Data Analyst with a strong interest in becoming a Data Scientist.<br>I enjoy working with data—cleaning it, analyzing it, and turning it into meaningful insights. I have hands-on experience with Python, SQL, and Power BI, and I’ve built projects involving Exploratory Data Analysis (EDA) and machine learning.<br>Currently, I’m focused on:<br>Improving my data analysis and visualization skills<br>Building real-world projects<br>Learning advanced SQL and statistics
+Hi, I’m Mahi 👋<br>I’m a BCA student and an aspiring Data Analyst with a strong interest in becoming a Data Scientist.<br>I enjoy working with data—cleaning it, analyzing it, and turning it into meaningful insights. I have hands-on experience with Python, SQL, and Power BI, and I’ve built projects involving Exploratory Data Analysis (EDA) and machine learning.<br>Currently, I’m focused on:<br>° Improving my data analysis and visualization skills<br>° Building real-world projects<br>° Learning advanced SQL and statistics
 
 
 ## 🌐 Socials:
@@ -15,10 +15,4 @@ Hi, I’m Mahi 👋<br>I’m a BCA student and an aspiring Data Analyst with a s
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Mahix098&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
-[![](https://komarev.com/ghpvc/?username=Mahix098&icon=0&color=2)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
